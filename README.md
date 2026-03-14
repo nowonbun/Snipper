@@ -1,0 +1,3 @@
+﻿# Snipper
+
+Initial README.
